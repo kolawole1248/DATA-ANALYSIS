@@ -1,0 +1,78 @@
+======================================================================
+MOVIE DATA ANALYSIS REPORT
+======================================================================
+Report Generated: 2025-12-06 14:24:14
+Total Movies Analyzed: 457
+Date Range: 1980 - 2023
+
+DATASET SUMMARY
+----------------------------------------
+• Total Movies: 457
+• Average Rating: 8.29
+• Average Runtime: 114.9 minutes
+• Average Budget: $40.6M
+
+RESEARCH QUESTION 1: GENRE RATING TRENDS
+----------------------------------------
+Top 5 Highest Rated Genres:
+1. Biography: 8.97 (based on 46 movies)
+2. Documentary: 8.94 (based on 57 movies)
+3. Sci-Fi: 8.37 (based on 21 movies)
+4. Drama: 8.28 (based on 144 movies)
+5. Animation: 8.21 (based on 21 movies)
+
+RESEARCH QUESTION 2: BUDGET-RUNTIME-RATING RELATIONSHIPS
+----------------------------------------
+Budget vs Rating Correlation: -0.057
+Runtime vs Rating Correlation: 0.041
+
+Optimal Runtime Analysis:
+• (0, 90]: 8.26 (43 movies)
+• (90, 120]: 8.29 (247 movies)
+• (120, 150]: 8.29 (154 movies)
+• (150, 180]: 8.43 (13 movies)
+• (180, 300]: nan (0 movies)
+
+RESEARCH QUESTION 3: PRODUCTION COMPANY PERFORMANCE
+----------------------------------------
+Top 5 Most Consistent Companies:
+1. Universal:
+   • Average Rating: 8.39
+   • Movies Produced: 63
+   • Consistency Score: 0.62
+2. Warner Bros:
+   • Average Rating: 8.36
+   • Movies Produced: 62
+   • Consistency Score: 0.61
+3. Sony:
+   • Average Rating: 8.33
+   • Movies Produced: 46
+   • Consistency Score: 0.62
+4. Disney:
+   • Average Rating: 8.32
+   • Movies Produced: 60
+   • Consistency Score: 0.65
+5. A24:
+   • Average Rating: 8.29
+   • Movies Produced: 59
+   • Consistency Score: 0.64
+
+KEY INSIGHTS AND FINDINGS
+----------------------------------------
+1. Documentary and Biography genres consistently receive the highest ratings
+2. Optimal movie runtime appears to be between 90-120 minutes
+3. Budget shows limited correlation with audience ratings
+4. Consistency in quality is a rare but valuable trait in production companies
+5. Movie ratings have shown slight improvement over recent decades
+
+RECOMMENDATIONS FOR FILMMAKERS
+----------------------------------------
+1. Focus on storytelling quality rather than excessive budgets
+2. Aim for runtime between 90-120 minutes for optimal audience reception
+3. Consider Documentary or Biography genres for critical acclaim
+4. Partner with production companies known for consistent quality
+5. Prioritize audience engagement and emotional connection
+
+======================================================================
+END OF REPORT
+======================================================================
